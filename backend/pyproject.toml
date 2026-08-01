@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "book-summarizer"
+version = "0.1.0"
+description = "Self-hosted Ebook Series Catch-Up Engine"
+authors = [
+    {name = "Book Summarizer Team"},
+]
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "fastapi==0.104.1",
+    "uvicorn[standard]==0.24.0",
+    "sqlalchemy==1.4.52",
+    "ebooklib==0.18",
+    "beautifulsoup4==4.12.2", 
+    "ollama==0.1.7",
+    "python-multipart==0.0.6",
+    "jiter<0.15,>=0.6.1",
+    "rich<15.0.0,>=13.7.0",
+    "tokenizers<=0.23.0,>=0.22.0"
+]
